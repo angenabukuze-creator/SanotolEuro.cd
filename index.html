@@ -68,8 +68,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .authbrand h1{color:var(--dark);font-size:27px}
 .tabs{display:flex;gap:8px;margin-bottom:15px}
 .tabs button{flex:1}
-
-/* Chargement de connexion et inscription */
 .auth-loading{position:fixed;inset:0;z-index:1000;background:#ffffffed;display:flex;align-items:center;justify-content:center;padding:20px}
 .auth-loading-card{width:min(340px,100%);background:#fff;border-radius:20px;padding:30px 20px;text-align:center;box-shadow:0 8px 35px #0002}
 .auth-spinner{width:58px;height:58px;border:6px solid #D8F0DE;border-top-color:#16A83B;border-right-color:#08752D;border-radius:50%;margin:0 auto 18px;animation:authSpin .75s linear infinite}
@@ -77,8 +75,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .auth-loading-title{font-size:18px;font-weight:900;color:#08752D}
 .auth-loading-sub{font-size:13px;color:#687482;margin-top:8px;line-height:1.5}
 @keyframes authSpin{to{transform:rotate(360deg)}}
-
-/* Carrousel de six photos */
 .photo-carousel{height:245px;position:relative;overflow:hidden;border-radius:18px;margin:0 0 15px;background:#123D25;box-shadow:0 4px 15px #0002}
 .photo-carousel .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease}
 .photo-carousel .slide.active{opacity:1;visibility:visible}
@@ -90,7 +86,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .carousel-dots{position:absolute;z-index:3;right:15px;bottom:13px;display:flex;gap:6px}
 .carousel-dots button{width:8px;height:8px;border:0;border-radius:50%;padding:0;background:#ffffff80}
 .carousel-dots button.active{width:21px;border-radius:8px;background:#fff}
-
 .home-hero{height:245px;border-radius:18px;overflow:hidden;position:relative;margin-bottom:15px;background:#164D32}
 .home-hero img{width:100%;height:100%;object-fit:cover}
 .home-hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,#052C1DD9,#052C1D25);display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:#fff}
@@ -192,8 +187,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .gift-status.info{display:block;background:#E3F2FD;color:#0D47A1;border:1px solid #BBDEFB}
 .gift-status.ok{display:block;background:#E8F5E9;color:#1B5E20;border:1px solid #C8E6C9}
 .gift-status.error{display:block;background:#FFEBEE;color:#B71C1C;border:1px solid #FFCDD2}
-
-/* Page équipe inspirée des captures */
 .team-top{background:linear-gradient(125deg,#56D333,#0BA12D);border-radius:0 0 18px 18px;padding:22px 15px 18px;margin:-14px -13px 18px;color:#fff}
 .team-top-title{text-align:center;font-size:21px;font-weight:900;margin-bottom:18px}
 .team-summary{border:1px solid #ffffff72;background:#ffffff17;border-radius:17px;padding:16px 12px}
@@ -333,7 +326,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 
   <div class="card" style="margin-top:14px">
    <h3>Besoin d’assistance ?</h3>
-   <a class="btn primary full" id="customerWhatsappButton" href="https://wa.me/243968416085" target="_blank" rel="noopener">💬 Service client WhatsApp</a>
    <a id="groupWhatsappButton" class="btn light full" href="https://chat.whatsapp.com/BfmsplXRtMaH9emWzeFP2y" target="_blank" rel="noopener">👥 Rejoindre le groupe WhatsApp</a>
    <a id="customerTelegramButton" class="btn primary full" href="https://t.me/Drcprom" target="_blank" rel="noopener">Service client Telegram</a>
    <a id="groupTelegramButton" class="btn light full" href="https://t.me/+dbpiuZGoZUE4MDhk" target="_blank" rel="noopener">Rejoindre le groupe Telegram</a>
@@ -524,7 +516,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
   <button class="moi-menu-button" onclick="showPage('team')"><span class="moi-menu-icon moi-blue">👥</span><span class="moi-menu-label">Mon équipe</span><span class="moi-menu-arrow">›</span></button>
   <button class="moi-menu-button" type="button" onclick="toggleWalletLink()"><span class="moi-menu-icon moi-orange">💳</span><span class="moi-menu-label">Lier mon compte de portefeuille</span><span class="moi-menu-arrow">›</span></button>
   <button class="moi-menu-button" onclick="togglePasswordForm()"><span class="moi-menu-icon moi-red">🔒</span><span class="moi-menu-label">Changer mon mot de passe</span><span class="moi-menu-arrow">›</span></button>
-  <a class="moi-menu-button" href="https://wa.me/243968416085" target="_blank" rel="noopener"><span class="moi-menu-icon moi-purple">🎧</span><span class="moi-menu-label">Service en ligne</span><span class="moi-menu-arrow">›</span></a>
   <button class="moi-menu-button" onclick="installApp()"><span class="moi-menu-icon moi-blue">📥</span><span class="moi-menu-label">APP Télécharger</span><span class="moi-menu-arrow">›</span></button>
   <button class="moi-menu-button" onclick="logout()"><span class="moi-menu-icon moi-red">↪</span><span class="moi-menu-label">Déconnexion</span><span class="moi-menu-arrow">›</span></button>
  </div>
@@ -532,10 +523,17 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
  <div id="walletLinkBox" class="card hidden" style="margin-top:16px">
   <h3>💳 Lier mon compte de portefeuille</h3>
   <p class="muted">Enregistrez le compte Mobile Money associé à votre portefeuille. Ces coordonnées seront aussi utilisées pour vos demandes de retrait.</p>
-  <label>Nom du titulaire</label><input id="walletLinkName" type="text" maxlength="100" placeholder="Nom complet du titulaire">
-  <label>Numéro Mobile Money</label><input id="walletLinkPhone" type="tel" maxlength="30" placeholder="Exemple : 0970000000">
+  <label>Nom du titulaire</label>
+  <input id="walletLinkName" type="text" maxlength="100" placeholder="Nom complet du titulaire">
+  <label>Numéro Mobile Money</label>
+  <input id="walletLinkPhone" type="tel" maxlength="30" placeholder="Exemple : 0970000000">
   <label>Opérateur</label>
-  <select id="walletLinkMethod"><option value="">Choisir l'opérateur</option><option>Airtel Money</option><option>Orange Money</option><option>M-Pesa</option></select>
+  <select id="walletLinkMethod">
+   <option value="">Choisir l'opérateur</option>
+   <option>Airtel Money</option>
+   <option>Orange Money</option>
+   <option>M-Pesa</option>
+  </select>
   <button class="btn primary full" type="button" onclick="saveWalletLink(this)">💾 Enregistrer mon compte portefeuille</button>
   <button class="btn light full" type="button" onclick="toggleWalletLink()">Fermer</button>
   <div id="walletLinkMessage" class="notice hidden"></div>
@@ -672,7 +670,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
    <label>Groupe WhatsApp</label><input id="settingWhatsappGroup">
    <label>Groupe Telegram</label><input id="settingTelegramGroup">
    <label>Telegram service</label><input id="settingTelegram">
-   <label>WhatsApp service</label><input id="settingWhatsapp">
    <label>Niveau 1 (%)</label><input id="settingRate1" type="number">
    <label>Niveau 2 (%)</label><input id="settingRate2" type="number">
    <label>Niveau 3 (%)</label><input id="settingRate3" type="number">
@@ -743,7 +740,6 @@ let platformSettings={
  payment_mpesa:{number:'0861823718',name:'REGINA'},
  customer_telegram:'https://t.me/Drcprom',
  telegram_group:'https://t.me/+dbpiuZGoZUE4MDhk',
- customer_whatsapp:'https://wa.me/243968416085',
  whatsapp_group:'https://chat.whatsapp.com/BfmsplXRtMaH9emWzeFP2y'
 };
 
@@ -1486,7 +1482,6 @@ async function loadTeam(){
   const totalCommission=commissions.filter(c=>isWithdrawalPaid(c.status)).reduce((s,c)=>s+Number(c.commission_amount_cdf||0),0);
   const todayStart=new Date();todayStart.setHours(0,0,0,0);
   const todayCommission=commissions.filter(c=>isWithdrawalPaid(c.status)&&new Date(c.created_at)>=todayStart).reduce((s,c)=>s+Number(c.commission_amount_cdf||0),0);
-
   $('teamReturnTotal').textContent=formatFC(totalCommission);
   $('teamTodayGains').textContent=formatFC(todayCommission);
   $('teamInvitedCount').textContent=String(levels[1].length);
@@ -1498,10 +1493,8 @@ async function loadTeam(){
    new Set(activeVIPs.filter(v=>levels[2].some(m=>String(m.id)===String(v.user_id))).map(v=>v.user_id)).size,
    new Set(activeVIPs.filter(v=>levels[3].some(m=>String(m.id)===String(v.user_id))).map(v=>v.user_id)).size
   ]);
-
   const rates=currentReferralRates();
   $('teamRatesText').innerHTML=`${rates[1]} % du revenu quotidien des produits des membres de niveau B<br>${rates[2]} % du revenu quotidien des produits des membres de niveau C<br>${rates[3]} % du revenu quotidien des produits des membres de niveau D`;
-
   if(!members.length){box.innerHTML='<div class="empty">Aucun membre trouvé dans les niveaux B, C et D.</div>';return}
   let html='';
   for(let level=1;level<=3;level++){
@@ -1798,7 +1791,6 @@ function applySettingsRows(rows){
   if(k==='payment_mpesa')platformSettings.payment_mpesa={number:v?.number||platformSettings.payment_mpesa.number,name:v?.name||platformSettings.payment_mpesa.name};
   if(k==='customer_telegram')platformSettings.customer_telegram=typeof v==='string'?v:(v?.url||platformSettings.customer_telegram);
   if(k==='telegram_group')platformSettings.telegram_group=typeof v==='string'?v:(v?.url||platformSettings.telegram_group);
-  if(k==='customer_whatsapp')platformSettings.customer_whatsapp=typeof v==='string'?v:(v?.url||platformSettings.customer_whatsapp);
   if(k==='whatsapp_group')platformSettings.whatsapp_group=typeof v==='string'?v:(v?.url||platformSettings.whatsapp_group);
  }
  applyBranding();applyPaymentDetails();
@@ -1818,7 +1810,6 @@ function applyBranding(){
  document.documentElement.style.setProperty('--light',lightenHex(color));
  $('authBrandName').textContent=platformSettings.platform_name||'SANOTOLEURO RDC';
  $('customerTelegramButton').href=safeURL(platformSettings.customer_telegram)||'https://t.me/Drcprom';
- $('customerWhatsappButton').href=safeURL(platformSettings.customer_whatsapp)||'https://wa.me/243968416085';
  $('groupTelegramButton').href=safeURL(platformSettings.telegram_group)||'https://t.me/+dbpiuZGoZUE4MDhk';
  $('groupWhatsappButton').href=safeURL(platformSettings.whatsapp_group)||'https://chat.whatsapp.com/BfmsplXRtMaH9emWzeFP2y';
  $('withdrawMinimumText').textContent=formatFC(platformSettings.withdrawal_minimum_cdf);
@@ -1846,7 +1837,7 @@ async function loadSettings(){
   $('settingAirtel').value=raw.payment_airtel?.number||'0973087965';$('settingAirtelName').value=raw.payment_airtel?.name||'BASHANGWA';
   $('settingOrange').value=raw.payment_orange?.number||'0899532643';$('settingOrangeName').value=raw.payment_orange?.name||'JACQUELINE';
   $('settingMpesa').value=raw.payment_mpesa?.number||'0861823718';$('settingMpesaName').value=raw.payment_mpesa?.name||'REGINA';
-  $('settingTelegram').value=s.customer_telegram;$('settingWhatsapp').value=s.customer_whatsapp;
+  $('settingTelegram').value=s.customer_telegram;
   $('settingTelegramGroup').value=s.telegram_group;$('settingWhatsappGroup').value=s.whatsapp_group;
   $('settingRate1').value=s.referral_rate_1;$('settingRate2').value=s.referral_rate_2;$('settingRate3').value=s.referral_rate_3;
   $('settingWithdrawalFee').value=s.withdrawal_fee_percent;$('settingWithdrawalMinimum').value=s.withdrawal_minimum_cdf;
@@ -1863,7 +1854,6 @@ async function saveSettings(e){
   {setting_key:'payment_orange',setting_value:{number:$('settingOrange').value.trim(),name:$('settingOrangeName').value.trim()}},
   {setting_key:'payment_mpesa',setting_value:{number:$('settingMpesa').value.trim(),name:$('settingMpesaName').value.trim()}},
   {setting_key:'customer_telegram',setting_value:$('settingTelegram').value.trim()},
-  {setting_key:'customer_whatsapp',setting_value:$('settingWhatsapp').value.trim()},
   {setting_key:'telegram_group',setting_value:$('settingTelegramGroup').value.trim()},
   {setting_key:'whatsapp_group',setting_value:$('settingWhatsappGroup').value.trim()},
   {setting_key:'referral_rate_1',setting_value:Number($('settingRate1').value)},
